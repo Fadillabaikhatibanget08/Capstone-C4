@@ -1,20 +1,26 @@
 {
   "name": "SIGAP PESISIR — Ujung Genteng",
   "short_name": "SIGAP PESISIR",
-  "description": "Prototype informasi dan simulasi evakuasi tsunami Ujung Genteng.",
+  "description": "Prototype akademik informasi spasial dan simulasi evakuasi tsunami Ujung Genteng.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f2f6f8",
-  "theme_color": "#10283f",
+  "background_color": "#f2f7f8",
+  "theme_color": "#073b4c",
   "lang": "id",
   "icons": [
     {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
