@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "titik_rumah_lantai2",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (36)", "long": 106.416, "lat": -7.356 }, "geometry": { "type": "Point", "coordinates": [ 106.416, -7.356 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (37)", "long": 106.417, "lat": -7.356 }, "geometry": { "type": "Point", "coordinates": [ 106.417, -7.356 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (38)", "long": 106.418, "lat": -7.355 }, "geometry": { "type": "Point", "coordinates": [ 106.418, -7.355 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (39)", "long": 106.42, "lat": -7.355 }, "geometry": { "type": "Point", "coordinates": [ 106.42, -7.355 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (40)", "long": 106.42, "lat": -7.355 }, "geometry": { "type": "Point", "coordinates": [ 106.42, -7.355 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (49)", "long": 106.422, "lat": -7.354 }, "geometry": { "type": "Point", "coordinates": [ 106.422, -7.354 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (50)", "long": 106.424, "lat": -7.354 }, "geometry": { "type": "Point", "coordinates": [ 106.424, -7.354 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (51)", "long": 106.425, "lat": -7.355 }, "geometry": { "type": "Point", "coordinates": [ 106.425, -7.355 ] } },
+{ "type": "Feature", "properties": { "id": null, "rumah": "RL 2 (52)", "long": 106.438, "lat": -7.355 }, "geometry": { "type": "Point", "coordinates": [ 106.438, -7.355 ] } }
+]
+}

@@ -1,0 +1,24 @@
+{
+  "area": "Ujung Genteng, Sukabumi",
+  "data_crs_output": "EPSG:4326",
+  "grid_features": 1577,
+  "road_features": 207,
+  "origin_points": 304,
+  "horizontal_destinations": 24,
+  "vertical_destinations": 9,
+  "route_bev_features": 912,
+  "route_horizontal_features": 7296,
+  "route_vertical_features": 2736,
+  "landuse_features": 7926,
+  "inundation_raster_bounds_leaflet": [
+    [
+      -7.388072141936304,
+      106.3848215364227
+    ],
+    [
+      -7.318872768349483,
+      106.49849970441579
+    ]
+  ],
+  "inundation_png_note": "Rendered visualization only, not classified hazard zones. Source raster preserved as GeoTIFF."
+}

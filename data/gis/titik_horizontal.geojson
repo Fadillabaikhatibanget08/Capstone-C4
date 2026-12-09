@@ -1,0 +1,31 @@
+{
+"type": "FeatureCollection",
+"name": "titik_horizontal",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null, "id tes": 1 }, "geometry": { "type": "Point", "coordinates": [ 106.439200650126267, -7.35422450568583 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 2 }, "geometry": { "type": "Point", "coordinates": [ 106.435991154313939, -7.354244818950466 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 3 }, "geometry": { "type": "Point", "coordinates": [ 106.441524915248181, -7.354259786619149 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 4 }, "geometry": { "type": "Point", "coordinates": [ 106.428575743602963, -7.353137211468267 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 5 }, "geometry": { "type": "Point", "coordinates": [ 106.427190165131023, -7.353117967322828 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 6 }, "geometry": { "type": "Point", "coordinates": [ 106.418458668695578, -7.353990368582938 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 7 }, "geometry": { "type": "Point", "coordinates": [ 106.416505900000018, -7.3544094 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 8 }, "geometry": { "type": "Point", "coordinates": [ 106.4143635, -7.3528695 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 9 }, "geometry": { "type": "Point", "coordinates": [ 106.416202827201957, -7.351334676511705 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 10 }, "geometry": { "type": "Point", "coordinates": [ 106.413155837506679, -7.346421004708412 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 11 }, "geometry": { "type": "Point", "coordinates": [ 106.4127206, -7.3455018 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 12 }, "geometry": { "type": "Point", "coordinates": [ 106.4069465, -7.3397092 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 13 }, "geometry": { "type": "Point", "coordinates": [ 106.459771572486446, -7.362603192788169 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 14 }, "geometry": { "type": "Point", "coordinates": [ 106.466199117064619, -7.365290958435136 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 15 }, "geometry": { "type": "Point", "coordinates": [ 106.470603888132857, -7.367448440963209 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 16 }, "geometry": { "type": "Point", "coordinates": [ 106.4829871, -7.3705029 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 17 }, "geometry": { "type": "Point", "coordinates": [ 106.485699851114305, -7.370690010351283 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 18 }, "geometry": { "type": "Point", "coordinates": [ 106.4590403, -7.3630441 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 19 }, "geometry": { "type": "Point", "coordinates": [ 106.4202986, -7.3529824 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 20 }, "geometry": { "type": "Point", "coordinates": [ 106.424835430112324, -7.352478099486815 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 21 }, "geometry": { "type": "Point", "coordinates": [ 106.4154457, -7.3534335 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 22 }, "geometry": { "type": "Point", "coordinates": [ 106.414597544736267, -7.347654233695601 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 23 }, "geometry": { "type": "Point", "coordinates": [ 106.415740844799984, -7.350375119200002 ] } },
+{ "type": "Feature", "properties": { "id": null, "id tes": 24 }, "geometry": { "type": "Point", "coordinates": [ 106.40505987342172, -7.331035923177146 ] } }
+]
+}
