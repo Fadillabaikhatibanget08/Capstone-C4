@@ -1,0 +1,29 @@
+PWA SIGAP PESISIR — potongan yang perlu ditambahkan ke index.html
+
+1) Di dalam <head>, setelah meta viewport, tambahkan:
+<meta name="theme-color" content="#10283f">
+<meta name="description" content="Prototype informasi dan simulasi evakuasi tsunami Ujung Genteng.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+2) Tepat sebelum </body>, tambahkan:
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(err => console.warn("Service worker gagal:", err));
+  });
+}
+</script>
+
+3) Pastikan judul tab di <title> menjadi:
+<title>SIGAP PESISIR | Evakuasi Tsunami Ujung Genteng</title>
+
+4) Upload tiga file dari folder ini ke root repository GitHub yang sama dengan index.html:
+manifest.webmanifest, sw.js, icon.svg
+
+5) Setelah commit, tunggu GitHub Pages selesai deploy. Buka URL Pages di Chrome Android, lalu pilih menu browser > Install app / Add to Home screen.
+Catatan: peta dasar OpenStreetMap dan sebagian fitur eksternal tetap membutuhkan internet. Cache offline tidak menjadikan rute evakuasi ini tervalidasi untuk keadaan darurat nyata.
