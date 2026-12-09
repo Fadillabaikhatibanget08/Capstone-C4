@@ -9,6 +9,16 @@
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+ .map-label{
+ background:#ffffff;
+ border:1px solid #0b7285;
+ border-radius:5px;
+ color:#073b4c;
+ font-size:11px;
+ font-weight:700;
+ padding:3px 6px;
+ box-shadow:0 1px 4px #0002;
+}
 <style>
 :root{--navy:#073b4c;--teal:#0b7285;--sea:#d8f3f0;--ink:#18323b;--muted:#647984;--bg:#f2f7f8;--orange:#f4a261}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Arial;color:var(--ink)}
@@ -96,7 +106,42 @@ const styleGrid={color:"#627d98",weight:.45,opacity:.28,fillOpacity:0};
 const styleLand=f=>{const c=["#d7e8b5","#e5c9a5","#8bb7d6","#91c8ad","#d7b5d9","#f1d17a","#b9c9d9","#c5a98b","#b4d4cc"];const n=Number(f.properties.gridcode)||0;return {color:"#ffffff",weight:.2,fillColor:c[Math.abs(n)%c.length],fillOpacity:.48}};
 function pointStyle(color){return {radius:5,color:"#fff",weight:1,fillColor:color,fillOpacity:.95}}
 async function loadGeo(name,opts={}){const r=await fetch(DATA+name);if(!r.ok)throw new Error("Tidak bisa memuat "+name);return r.json()}
-function addGeo(name,style,pointColor){return loadGeo(name).then(data=>L.geoJSON(data,{style:style,pointToLayer:(f,ll)=>L.circleMarker(ll,pointStyle(pointColor)),onEachFeature:(f,l)=>{const p=f.properties||{};let text=Object.entries(p).filter(([k,v])=>v!==null&&v!==undefined&&v!=="").slice(0,6).map(([k,v])=>`${k}: ${v}`).join("<br>");if(text)l.bindPopup(text)}}).addTo(map))}
+function addGeo(name,style,pointColor){
+ return loadGeo(name).then(data=>L.geoJSON(data,{
+  style:style,
+  pointToLayer:(f,ll)=>L.circleMarker(ll,pointStyle(pointColor)),
+  onEachFeature:(f,l)=>{
+   const p=f.properties||{};
+   let text=Object.entries(p)
+    .filter(([k,v])=>v!==null&&v!==undefined&&v!=="")
+    .slice(0,6)
+    .map(([k,v])=>`${k}: ${v}`)
+    .join("<br>");
+
+   if(text)l.bindPopup(text);
+
+   let label="";
+   if(name==="titik_awal.geojson"){
+    label="Titik Awal "+p["id asal"];
+   }
+   else if(name==="titik_horizontal.geojson"){
+    label="Area Horizontal "+p["id tes"];
+   }
+   else if(name==="titik_rumah_lantai2.geojson"){
+    label=p.rumah;
+   }
+
+   if(label){
+    l.bindTooltip(label,{
+     permanent:true,
+     direction:"top",
+     offset:[0,-6],
+     className:"map-label"
+    });
+   }
+  }
+ }).addTo(map))
+}
 const promises=[
  addGeo("batas_area.geojson",{color:"#0b7285",weight:3,fillOpacity:.03}).then(l=>{areaLayer=l}),
  addGeo("jalan.geojson",styleRoad).then(l=>layers.road=l),
