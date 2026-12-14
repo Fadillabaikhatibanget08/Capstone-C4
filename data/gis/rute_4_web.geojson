@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "name": "rute_4_web",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama": "VRE 4",
+        "Longitude": 106.4034333,
+        "Latitude": -7.343349999999992,
+        "X_UTM": 654942.04,
+        "Y_UTM": 9187978.48,
+        "Koordinat_DMS": "7°20'36.06\"S 106°24'12.36\"E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4034333,
+          -7.343349999999992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Nama": "VRE 5",
+        "Longitude": 106.410725,
+        "Latitude": -7.359969399999994,
+        "X_UTM": 655740.66,
+        "Y_UTM": 9186137.45,
+        "Koordinat_DMS": "7°21'35.89\"S 106°24'38.61\"E"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.410725,
+          -7.359969399999994
+        ]
+      }
+    }
+  ]
+}
